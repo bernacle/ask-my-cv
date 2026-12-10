@@ -10,6 +10,10 @@ Bruno builds backend and frontend systems for a modern cloud platform serving AI
 
 Relevant work includes Go API resources for Projects, Organizations, Memberships, role-based access patterns, customer accounts, customer dashboard development, marketing site development, authentication flows, API integration, production deployment, observability, and security-sensitive identity flows.
 
+## Agent Sandboxes At Nirvana Labs
+
+Bruno designed and implemented the API layer for Agent Sandboxes at Nirvana Labs, enabling isolated AI agent execution environments within private virtual machines.
+
 ## Networking And Compute Provisioning At Nirvana Labs
 
 Bruno extended the cloud API to support a second networking and compute backend.
@@ -55,3 +59,13 @@ The app included live maps with directions, Square payments, image and PDF uploa
 As Full Stack Engineer and Co-Founder at Combinis, Bruno launched an internal classified advertisements app for employees of large companies using React Native and Firebase.
 
 The app reached 2,000 downloads within one week of release before being discontinued during the pandemic.
+
+## Lectio Aurea
+
+Bruno independently built and launched Lectio Aurea (https://lectioaurea.com), an AI research platform with RAG, semantic search, document ingestion, and subscriptions.
+
+It is built with Next.js, PostgreSQL with pgvector, and Go.
+
+## DeezDiffs
+
+Bruno built DeezDiffs, an AI-powered GitHub code review tool with automated findings, confidence scoring, and pull request integrations.

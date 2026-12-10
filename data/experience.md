@@ -10,6 +10,10 @@ Bruno is a Senior Software Engineer at Nirvana Labs, working remotely since 2025
 
 He builds backend and frontend systems for a modern cloud platform serving AI, gaming, blockchain, and real-time workloads. His work includes Go API resources such as Projects, Organizations, Memberships, and role-based access patterns for multi-tenant customer accounts.
 
+He designed and implemented the API layer for Agent Sandboxes, enabling isolated AI agent execution environments within private virtual machines.
+
+He led the launch of S3-compatible object storage across two regions, delivering APIs, tenant isolation, quotas, usage-based billing, and a customer dashboard.
+
 He extended the cloud API to support a second networking and compute backend. He implemented Temporal workflows for VPC provisioning and teardown, VM provisioning, and firewall rules in a new region, including public IPs, NAT, CIDR allocation, capacity checks, retries, and rollback.
 
 He also built the customer dashboard and marketing site from the ground up, owning frontend architecture, API integration, authentication flows, and production deployment.

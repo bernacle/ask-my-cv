@@ -28,6 +28,8 @@ title: Skills
 ## Cloud And Infrastructure
 
 - Kubernetes
+- Kube-OVN
+- Harvester
 - AWS
 - Terraform
 - Temporal
@@ -54,6 +56,15 @@ title: Skills
 - OAuth 2.0
 - Secure APIs
 - Financial compliance
+
+## AI Engineering
+
+- LLM integrations
+- RAG
+- pgvector
+- Semantic search
+- Embeddings
+- Agent orchestration
 
 ## Domain Experience
 

@@ -6,7 +6,13 @@ title: AI And Learning
 
 ## AI And RAG Projects
 
-Bruno built Logfolio, an AI-powered app where users could write daily work logs and generate summaries for performance reviews or tailored cover letters.
+Bruno independently built and launched Lectio Aurea (https://lectioaurea.com), an AI research platform with RAG, semantic search, document ingestion, and subscriptions using Next.js, PostgreSQL/pgvector, and Go.
+
+He built DeezDiffs, an AI-powered GitHub code review tool with automated findings, confidence scoring, and pull request integrations.
+
+At Nirvana Labs, he designed and implemented the API layer for Agent Sandboxes, enabling isolated AI agent execution environments within private virtual machines.
+
+Bruno also built Logfolio, an AI-powered app where users could write daily work logs and generate summaries for performance reviews or tailored cover letters.
 
 He has also been exploring RAG projects like Ask My CV, where career history, resume content, projects, and interview answers can become searchable source material for applications, recruiters, and interview preparation.
 
